@@ -1,0 +1,1 @@
+{"description":"Sdílený funkční základ ekosystému Synthesis (lokální, bez závislostí).","engines":{"node":">=24"},"name":"synthesis-zaklad","private":true,"scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
