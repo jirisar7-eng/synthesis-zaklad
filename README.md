@@ -2,7 +2,7 @@
 
 Sdílený funkční základ ekosystému Synthesis, verze **0.1.0**. Lokální balíček
 bez závislostí (čisté ESM moduly, Node 24), ze kterého vycházejí nové projekty
-se Samem. **Jen lokálně — žádný push ani deploy bez výslovného schválení Jiřího**
+se Samem. **Zdroj pushnutý do tohoto repa po schválení Jiřího 18. 12. 2026; žádný deploy bez schválení**
 pro konkrétní verzi a artefakt.
 
 ## Proč existuje
